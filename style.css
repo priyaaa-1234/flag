@@ -1,0 +1,18 @@
+.parent{
+    width:400px;
+    height:300px;
+}
+.child1{
+    background-color:orange;
+    
+    height:100px;
+}
+.child2{
+    background-color:white;
+    height:100px;
+    
+}
+.child3{
+    background-color: green;
+    height:100px;
+}
